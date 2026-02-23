@@ -1,0 +1,12 @@
+Abstaining from all or some food or drink for a specified period of time is called fasting. Generally, most fasts are performed within 24-72 hours. Intermittent fasting, on the other hand, involves cycling between eating and fasting, from hours to days at a time.
+
+In Islam, fasting is the practice of abstaining, usually from food, drink and anything which substitutes food and drink. During the holy month of Ramadan, sawm is observed between dawn and nightfall when the adhan of the Maghrib prayer is sounded. Fasting has been prescribed to all Muslims as a form of religious obligation for overcoming their lust and desires within a reasonable limit so that one can control oneself and prevent becoming a slave to their appetites.
+
+But fasting has many scientific benefits. Muslims as well as anyone can observe fasting to maintain good health. Alternate-day fasting (alternating between a 24-hour "fast day" when the person eats less than 25% of usual energy needs, followed by a 24-hour non-fasting "feast day" period) has been shown to improve cardiovascular and metabolic biomarkers similarly to a calorie restriction diet in people who are overweight, obese or have metabolic syndrome. A 2021 review found that moderate alternate-day fasting for two to six months was associated with reductions of body weight, body mass index, and cardiometabolic risk factors in overweight or obese adults.
+In one review, fasting improved alertness, mood, and subjective feelings of well-being, possibly improving overall symptoms of depression, and boosting cognitive performance. There is little evidence to suggest that intermittent fasting for periods shorter than 24 hours is effective for sustained weight loss in obese adults. Studies discovered that intermittent fasting boosts working memory in animals and verbal memory in adult humans. Intermittent fasting improved blood pressure and resting heart rates as well as other heart-related measurements. Intermittent fasting has been shown to have major benefits for insulin resistance and to lead to an impressive reduction in blood sugar levels. Anything that reduces insulin resistance should help lower your blood sugar levels and protect against type 2 diabetes. 
+
+In short, fasting supports hormones and genes that influence metabolism, may support weight loss, supports blood sugar management, supports gut health, supports heart health, may help disease prevention, may delay aging and support growth and metabolism, may reset your circadian rhythm.
+
+
+
+
